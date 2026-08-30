@@ -2,10 +2,6 @@
 
 A responsive profile card built using **HTML and CSS** as part of a Frontend Mentor challenge.
 
-## 🔗 Live Preview
-
-(put your deployed link here — GitHub Pages / Netlify)
-
 ## 📌 About the Project
 
 This project recreates a social profile card UI from a design.
